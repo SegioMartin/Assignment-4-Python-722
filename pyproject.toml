@@ -1,0 +1,29 @@
+[project]
+name = "mmgmt722-assignment4"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sergei Chernyshev", email = "chernyss@mcmaster.ca" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "datasets>=5.2.0",
+    "duckdb>=2.0.1",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "nbformat>=5.11.1",
+    "pandas>=3.1.1",
+    "plotly>=7.1.0",
+    "scikit-learn>=1.9.1",
+    "torch>=2.15.0",
+    "transformers>=5.24.0",
+]
+
+[project.scripts]
+mmgmt722-assignment4 = "mmgmt722_assignment4:main"
+
+[build-system]
+requires = ["uv_build>=0.13.1,<0.14.0"]
+build-backend = "uv_build"
